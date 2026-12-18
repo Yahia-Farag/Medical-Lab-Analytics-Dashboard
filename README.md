@@ -4,17 +4,17 @@ An end-to-end operational and financial analysis project for a medical laborator
 
 Built with **Google Looker Studio** to help lab management monitor turnaround times (SLA), track branch revenue, and optimize staffing and service channels.
 
-🔗 **[View Live Interactive Dashboard on Looker Studio](https://datastudio.google.com/reporting/7d7640db-2626-498c-8c63-53d076f96572)**
+🔗 **[View Live Dashboard on Looker Studio](https://datastudio.google.com/reporting/7d7640db-2626-498c-8c63-53d076f96572)**
 
 ---
 
 ## 📊 Dashboard Preview
 
 ### 1. Operations Overview
-![Operations Dashboard](Medical_Lab_Dashboard-1.png)
+![Operations Dashboard](Dashboard/Medical_Lab_Dashboard-1.png)
 
 ### 2. Financial Performance Overview
-![Financial Dashboard](Medical_Lab_Dashboard-2.png)
+![Financial Dashboard](Dashboard/Medical_Lab_Dashboard-2.png)
 
 ---
 
@@ -51,4 +51,4 @@ Built with **Google Looker Studio** to help lab management monitor turnaround ti
 
 ## 🛠️ Tools & Files
 - **Visualization & BI:** Google Looker Studio (Interactive Filters, Cross-Page Navigation Buttons, Custom KPIs)
-- **Dataset:** [`Data_NGI_Final_Project.csv`](Data_NGI_Final_Project.csv)
+- **Dataset:** [`Data_NGI_Final_Project.csv`](Documentation/Data_NGI_Final_Project.csv)
